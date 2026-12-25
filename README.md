@@ -10,6 +10,8 @@
 
 ### [⬇️ Скачать последнюю версию](https://github.com/funnynewguy001/Otus/releases/latest)
 
+[Официальный сайт](https://otusrp.dpdns.org)
+
 </div>
 
 ---
